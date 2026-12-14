@@ -1163,6 +1163,9 @@ Andariel			7	983	983	983	1024	1	"gld,mul=1280"	228	Act 2 Equip A	395	Act 2 Junk	
 Andariel (N)			7	983	983	983	1024	1	"gld,mul=1536"	228	Act 2 (N) Equip A	395	Act 2 (N) Junk	311	Act 2 (N) Good	62																0
 Andariel (H)			7	983	983	983	1024	1	"gld,mul=2048"	224	Act 4 (H) Equip A	387	Act 4 (H) Junk	305	Act 4 (H) Good	70																0
 Andarielq			7	995	995	1024	1024	1	Act 2 Equip A	845	Act 2 Good	133																				0
-Map Boss T1		85	-3	983	983	983	1024	0	Map Boss TC	1	Replica	1	Map Boss Uber Relic	1																		0
-Map Boss T2		85	-3	983	983	983	1024	0	Map Boss TC	1	Replica	1	Map Boss Uber Relic	1																		0
-Map Boss T3		85	-3	983	983	983	1024	0	Map Boss TC	1	Replica	1	Map Boss Uber Relic	1																		0
+RA Map Boss Main T1			5					0	Act 5 (H) Equip C	262	Act 5 (H) Good	20	T1 Map Drop	15	dcbl	3	dcho	1	dcso	2	rtmv	2	lucc	2								0
+RA Map Boss Main T2			5					0	Act 5 (H) Equip C	262	Act 5 (H) Good	20	T2 Map Drop	15	dcbl	3	dcho	1	dcso	2	rtmv	2	lucc	2								0
+RA Map Boss Main T3			5					0	Act 5 (H) Equip C	262	Act 5 (H) Good	20	T3 Map Drop	15	dcbl	3	dcho	1	dcso	2	rtmv	2	lucc	2								0
+Map Boss T1		85	-3	983	983	983	1024	0	RA Map Boss Main T1	1	Replica	1	Map Boss Uber Relic	1																		0
+Map Boss T2		85	-3	983	983	983	1024	0	RA Map Boss Main T2	1	Replica	1	Map Boss Uber Relic	1																		0
+Map Boss T3		85	-3	983	983	983	1024	0	RA Map Boss Main T3	1	Replica	1	Map Boss Uber Relic	1																		0

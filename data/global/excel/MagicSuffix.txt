@@ -59,7 +59,7 @@ of Accuracy	56	0	1	1	18		13				0	16	dex		7	10											scep	miss	boot	glov	ring
 of Precision	57	0	1	1	22		16				0	16	dex		11	15											scep	miss	amul												0
 of Precision	58	0	1	1	60		45				0	16	dex		11	15											armo	ring													0
 of Perfection	59	0	1	1	30		22				0	16	dex		16	20									1	dgld	miss	glov	amul												0
-of Balance	60	0	1	1	5		3				0	17	balance1		10	10											armo							glov							0
+of Balance	60	0	1	1	5		3				0	17	balance1		10	10											armo	lchs						glov							0
 of Stability	61	0	1	1	9		6				0	17	balance3		20	20									1	dyel	armo							glov							0
 	62										0																														0
 of Regeneration	63	0	1	1	10		7				0	19	regen		3	3											scep	belt	ring	amul											0
