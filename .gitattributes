@@ -1,2 +1,3 @@
 data/** -text
 *.dll -text
+*.filter -text
